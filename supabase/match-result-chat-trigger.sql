@@ -88,13 +88,13 @@ begin
   if claimed = 0 then return new; end if;
 
   case new.match_id
-    when 1 then red_names := 'Brian Bondurant & Shane Nemechek'; black_names := 'Tyler Metzger & Josh Masrud';
-    when 2 then red_names := 'Ryan Sloop & Jason Hoffman'; black_names := 'Jim Hammen & Mark Hernandez';
-    when 3 then red_names := 'Ryley Haas & Brent Fry'; black_names := 'Brian Dick & Colin Davis';
-    when 4 then red_names := 'Jeremy Zimney & Will Allen'; black_names := 'Jason McCandless & Van Ryan Belanger';
-    when 5 then red_names := 'Andrew Madl & Alex Ward'; black_names := 'David Dunn & Chris Brown';
-    when 6 then red_names := 'Austin Osborn & Matt Klinger'; black_names := 'Ryan Pidhaichuk & JW Roeder';
-    when 7 then red_names := 'Tommy Slaughter & Andrew Firkins'; black_names := 'Jared Dunn & Zach Renn';
+    when 1 then red_names := 'Player 1 & Player 2'; black_names := 'Player 3 & Player 4';
+    when 2 then red_names := 'Player 5 & Player 6'; black_names := 'Player 7 & Player 8';
+    when 3 then red_names := 'Player 9 & Player 10'; black_names := 'Player 11 & Player 12';
+    when 4 then red_names := 'Player 13 & Player 14'; black_names := 'Player 15 & Player 16';
+    when 5 then red_names := 'Player 17 & Player 18'; black_names := 'Player 19 & Player 20';
+    when 6 then red_names := 'Player 21 & Player 22'; black_names := 'Player 23 & Player 24';
+    when 7 then red_names := 'Player 25 & Player 26'; black_names := 'Player 27 & Player 28';
     else return new;
   end case;
 
